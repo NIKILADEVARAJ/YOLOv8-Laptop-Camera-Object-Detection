@@ -57,7 +57,7 @@ https://github.com/ultralytics/ultralytics
 **Platform:** Anaconda + Jupyter Notebook only.
 
 ## Program
-```
+```python
 import cv2
 
 # Open the web camera
@@ -157,7 +157,7 @@ cv2.destroyAllWindows()
 ```
 ## Output
 
-<img width="808" height="667" alt="Screenshot 2026-12-11 151235" src="https://github.com/user-attachments/assets/301efa7c-c196-4096-8072-08d831b46ad4" />
+<img width="825" height="552" alt="Screenshot 2026-12-13 130644" src="https://github.com/user-attachments/assets/6bb5f735-5096-48eb-a16f-36434d23f17b" />
 
 ## Result
 
